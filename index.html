@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>С 14 февраля ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ЛЕВЫЙ КОЛЛАЖ -->
+    <div class="side-collage left">
+        <img src="img1.jpg">
+        <img src="img2.jpg">
+    </div>
+
+    <!-- ЦЕНТРАЛЬНАЯ КАРТОЧКА -->
+    <div class="card">
+        <div class="heart">❤️</div>
+        <h1>С Днём Святого Валентина</h1>
+
+        <p id="wish">Нажми на кнопку 💕</p>
+        <button id="wishBtn">Показать пожелание</button>
+
+        <!-- МУЗЫКАЛЬНЫЙ ПЛЕЕР -->
+        <div class="player">
+            <div class="player-info">
+                <span class="song-title">Песня 🎶</span>
+                <span class="time" id="time">0:00</span>
+            </div>
+
+            <div class="progress-container" id="progress-container">
+                <div class="progress" id="progress"></div>
+            </div>
+
+            <button class="play-btn" id="playBtn">▶</button>
+
+            <audio id="audio">
+                <source src="music.opus" type='audio/ogg;codecs="opus"'>
+            </audio>
+        </div>
+    </div>
+
+    <!-- ПРАВЫЙ КОЛЛАЖ -->
+    <div class="side-collage right">
+        <img src="img3.jpg">
+        <img src="img4.jpg">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
